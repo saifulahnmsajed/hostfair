@@ -1,0 +1,37 @@
+# HostFair Benchmark-Tuned Configuration (60% Noisy CPU Threshold)
+# Identical to config.yaml except cpu_noisy_min is tuned to 60.0% for
+# single-core multi-app contention benchmarks where HTTP victims use ~32% CPU.
+
+mode: adaptive
+interval_seconds: 2
+cgroup_root: /sys/fs/cgroup/hostfair.slice
+
+apps:
+  app_shop:
+    base_weight: 100
+    description: "E-commerce storefront (simulated noisy neighbor)"
+  app_blog:
+    base_weight: 100
+    description: "Content blog service (victim application)"
+  app_api:
+    base_weight: 200
+    description: "High-priority core API service"
+
+thresholds:
+  psi_normal_max: 10.0
+  psi_contention_min: 15.0
+  # Benchmark-tuned threshold (main config.yaml remains 70.0)
+  cpu_noisy_min: 60.0
+  psi_cooldown_max: 5.0
+  cooldown_cycles_required: 3
+
+controls:
+  weight_min: 20
+  weight_max: 500
+  weight_step: 25
+  noisy_cpu_max: "60000 100000"
+  static_cpu_max: "33000 100000"
+  default_cpu_max: "max"
+
+logging:
+  metrics_file: "logs/metrics.csv"

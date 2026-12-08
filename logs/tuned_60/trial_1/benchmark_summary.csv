@@ -1,0 +1,16 @@
+mode,app,phase,requests,errors,throughput_rps,p50_ms,p95_ms,avg_cpu_pct,max_cpu_pct,avg_psi_avg10,max_psi_avg10,min_weight,max_weight,applied_cpu_limits
+default,app_shop,contention,0,0,0.00,0.00,0.00,39.45,69.38,15.02,27.51,100,100,max
+default,app_blog,contention,480,0,20.02,27.75,33.35,23.35,25.25,16.60,25.77,100,100,max
+default,app_blog,recovery,240,0,20.06,19.83,26.82,23.35,25.25,16.60,25.77,100,100,max
+default,app_api,contention,240,0,10.03,16.69,20.70,9.06,10.57,5.36,7.46,200,200,max
+default,app_api,recovery,120,0,10.07,18.12,20.77,9.06,10.57,5.36,7.46,200,200,max
+static,app_shop,contention,0,0,0.00,0.00,0.00,19.37,33.43,34.72,60.58,100,100,33000 100000
+static,app_blog,contention,480,0,20.02,20.93,40.28,24.20,27.74,17.11,21.94,100,100,33000 100000
+static,app_blog,recovery,240,0,20.06,17.35,27.88,24.20,27.74,17.11,21.94,100,100,33000 100000
+static,app_api,contention,240,0,10.03,16.15,34.33,11.54,16.93,5.52,6.62,200,200,33000 100000
+static,app_api,recovery,120,0,10.07,16.31,21.63,11.54,16.93,5.52,6.62,200,200,33000 100000
+adaptive,app_shop,contention,0,0,0.00,0.00,0.00,35.35,69.05,22.43,35.82,75,100,60000 100000|max
+adaptive,app_blog,contention,480,0,20.03,25.76,28.81,23.27,24.68,14.92,17.08,100,125,max
+adaptive,app_blog,recovery,240,0,20.06,19.62,27.45,23.27,24.68,14.92,17.08,100,125,max
+adaptive,app_api,contention,240,0,10.04,16.90,18.24,9.07,10.72,6.63,7.83,200,200,max
+adaptive,app_api,recovery,120,0,10.07,16.05,21.14,9.07,10.72,6.63,7.83,200,200,max

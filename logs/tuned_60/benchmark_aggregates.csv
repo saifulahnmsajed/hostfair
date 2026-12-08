@@ -1,0 +1,13 @@
+mode,app,phase,trials,p95_median_ms,p95_min_ms,p95_max_ms,p50_median_ms,throughput_median_rps,throughput_min_rps,throughput_max_rps,errors_total
+default,app_blog,contention,3,31.79,29.56,33.35,26.59,20.02,20.02,20.02,0
+default,app_blog,recovery,3,26.47,26.25,26.82,19.83,20.06,20.06,20.06,0
+default,app_api,contention,3,20.70,17.40,20.77,16.79,10.03,10.03,10.03,0
+default,app_api,recovery,3,20.77,20.65,21.25,13.93,10.07,10.07,10.07,0
+static,app_blog,contention,3,40.28,36.42,43.51,22.07,20.03,20.02,20.03,0
+static,app_blog,recovery,3,27.91,27.88,38.11,20.07,20.06,20.05,20.06,0
+static,app_api,contention,3,24.67,22.35,34.33,16.15,10.03,10.03,10.04,0
+static,app_api,recovery,3,22.02,21.63,32.63,15.22,10.07,10.07,10.07,0
+adaptive,app_blog,contention,3,28.81,27.21,33.16,25.76,20.02,20.02,20.03,0
+adaptive,app_blog,recovery,3,26.56,26.47,27.45,18.20,20.06,20.06,20.06,0
+adaptive,app_api,contention,3,19.42,18.24,19.66,17.11,10.03,10.03,10.04,0
+adaptive,app_api,recovery,3,20.40,19.89,21.14,14.39,10.07,10.07,10.07,0

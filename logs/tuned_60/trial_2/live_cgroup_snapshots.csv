@@ -1,0 +1,19 @@
+timestamp,trial,mode,checkpoint,app,live_cpu_weight,live_cpu_max,live_psi_some_avg10
+2026-12-08T22:14:28+06:00,2,default,end_contention,app_shop,100,max 100000,28.26
+2026-12-08T22:14:28+06:00,2,default,end_contention,app_blog,100,max 100000,24.15
+2026-12-08T22:14:28+06:00,2,default,end_contention,app_api,200,max 100000,7.73
+2026-12-08T22:14:40+06:00,2,default,end_recovery_pre_shutdown,app_shop,100,max 100000,8.51
+2026-12-08T22:14:40+06:00,2,default,end_recovery_pre_shutdown,app_blog,100,max 100000,14.62
+2026-12-08T22:14:40+06:00,2,default,end_recovery_pre_shutdown,app_api,200,max 100000,5.46
+2026-12-08T22:15:11+06:00,2,static,end_contention,app_shop,100,33000 100000,60.39
+2026-12-08T22:15:11+06:00,2,static,end_contention,app_blog,100,33000 100000,20.75
+2026-12-08T22:15:11+06:00,2,static,end_contention,app_api,200,33000 100000,8.46
+2026-12-08T22:15:23+06:00,2,static,end_recovery_pre_shutdown,app_shop,100,33000 100000,18.40
+2026-12-08T22:15:23+06:00,2,static,end_recovery_pre_shutdown,app_blog,100,33000 100000,14.53
+2026-12-08T22:15:23+06:00,2,static,end_recovery_pre_shutdown,app_api,200,33000 100000,5.96
+2026-12-08T22:15:54+06:00,2,adaptive,end_contention,app_shop,100,max 100000,28.76
+2026-12-08T22:15:54+06:00,2,adaptive,end_contention,app_blog,100,max 100000,26.70
+2026-12-08T22:15:54+06:00,2,adaptive,end_contention,app_api,200,max 100000,7.79
+2026-12-08T22:16:06+06:00,2,adaptive,end_recovery_pre_shutdown,app_shop,100,max 100000,8.66
+2026-12-08T22:16:06+06:00,2,adaptive,end_recovery_pre_shutdown,app_blog,100,max 100000,15.40
+2026-12-08T22:16:06+06:00,2,adaptive,end_recovery_pre_shutdown,app_api,200,max 100000,5.29

@@ -1,0 +1,10 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

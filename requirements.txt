@@ -1,0 +1,5 @@
+# HostFair Python dependencies (standard library + strictly allowed packages)
+pyyaml
+rich
+matplotlib
+pytest

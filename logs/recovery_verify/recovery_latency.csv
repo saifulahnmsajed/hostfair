@@ -1,0 +1,5 @@
+mode,app,phase,requests,errors,throughput_rps,p50_ms,p95_ms
+adaptive,app_api,contention,240,0,10.03,15.96,17.63
+adaptive,app_blog,contention,480,0,20.02,24.71,29.63
+adaptive,app_api,recovery,600,0,10.01,14.14,21.16
+adaptive,app_blog,recovery,1200,0,20.01,19.97,26.87

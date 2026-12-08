@@ -1,0 +1,26 @@
+[2026-12-08T22:41:27] cycle=1 state=NORMAL cooldown=0/3 psi=(app_shop=0.00% app_blog=0.90% app_api=0.18%)
+[2026-12-08T22:41:29] cycle=2 state=NORMAL cooldown=0/3 psi=(app_shop=0.00% app_blog=0.92% app_api=0.32%)
+[2026-12-08T22:41:31] cycle=3 state=NORMAL cooldown=0/3 psi=(app_shop=0.00% app_blog=1.11% app_api=0.45%)
+[2026-12-08T22:41:33] cycle=4 state=NORMAL cooldown=0/3 psi=(app_shop=0.36% app_blog=1.09% app_api=0.36%)
+[2026-12-08T22:41:35] cycle=5 state=NORMAL cooldown=0/3 psi=(app_shop=2.83% app_blog=4.52% app_api=0.30%)
+[2026-12-08T22:41:37] cycle=6 state=NORMAL cooldown=0/3 psi=(app_shop=4.67% app_blog=7.50% app_api=0.24%)
+[2026-12-08T22:41:39] cycle=7 state=NORMAL cooldown=0/3 psi=(app_shop=6.36% app_blog=10.13% app_api=0.20%)
+[2026-12-08T22:41:41] cycle=8 state=NORMAL cooldown=0/3 psi=(app_shop=7.74% app_blog=12.28% app_api=0.16%)
+[2026-12-08T22:41:43] cycle=9 state=NORMAL cooldown=0/3 psi=(app_shop=8.88% app_blog=14.04% app_api=0.13%)
+[2026-12-08T22:41:45] cycle=10 state=CONTENTION cooldown=0/3 psi=(app_shop=9.80% app_blog=15.66% app_api=0.11%) | Contention: throttled ['app_shop'] (cap=60000 100000), boosted ['app_blog']
+[2026-12-08T22:41:47] cycle=11 state=CONTENTION cooldown=0/3 psi=(app_shop=12.74% app_blog=16.27% app_api=0.09%) | Contention: throttled ['app_shop'] (cap=60000 100000), boosted ['app_blog']
+[2026-12-08T22:41:49] cycle=12 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=17.31% app_blog=15.85% app_api=0.07%)
+[2026-12-08T22:41:51] cycle=13 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=17.62% app_blog=14.07% app_api=0.06%)
+[2026-12-08T22:41:53] cycle=14 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=14.43% app_blog=11.70% app_api=0.04%)
+[2026-12-08T22:41:55] cycle=15 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=11.81% app_blog=9.76% app_api=0.03%)
+[2026-12-08T22:41:57] cycle=16 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=9.67% app_blog=7.99% app_api=0.03%)
+[2026-12-08T22:41:59] cycle=17 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=7.92% app_blog=6.54% app_api=0.02%)
+[2026-12-08T22:42:01] cycle=18 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=6.48% app_blog=5.36% app_api=0.02%)
+[2026-12-08T22:42:03] cycle=19 state=COOLDOWN_WAIT cooldown=0/3 psi=(app_shop=5.31% app_blog=4.38% app_api=0.01%)
+[2026-12-08T22:42:05] cycle=20 state=COOLDOWN_WAIT cooldown=1/3 psi=(app_shop=4.34% app_blog=3.59% app_api=0.01%) | Cooldown 1/3 (all PSI < 5%)
+[2026-12-08T22:42:07] cycle=21 state=COOLDOWN_WAIT cooldown=2/3 psi=(app_shop=3.56% app_blog=2.94% app_api=0.01%) | Cooldown 2/3 (all PSI < 5%)
+[2026-12-08T22:42:09] cycle=22 state=RECOVERING cooldown=3/3 psi=(app_shop=2.91% app_blog=2.40% app_api=0.00%) | Cooldown satisfied: stepping weights toward baseline and cpu.max=max
+[2026-12-08T22:42:11] cycle=23 state=NORMAL cooldown=0/3 psi=(app_shop=2.38% app_blog=2.15% app_api=0.00%) | Recovery complete: baseline weights and cpu.max=max restored
+
+HostFair shutdown (signal SIGTERM): Restored baseline weights and uncapped 
+cpu.max (dry_run=False).

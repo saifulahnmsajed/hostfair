@@ -1,0 +1,6 @@
+# Ensure shell scripts always use LF line endings on Linux/WSL clones
+*.sh text eol=lf
+*.py text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.csv text eol=lf

@@ -1,0 +1,56 @@
+# HostFair Configuration (CSE-3631 OS Project)
+# Adaptive Linux CPU Resource Management via cgroups v2 & PSI
+
+# Operating mode:
+#   default  - No HostFair throttling; baseline base weights & cpu.max = max
+#   static   - Fixed cpu.max cap (33%) applied to all monitored apps
+#   adaptive - Dynamic PSI + CPU% control loop (2-second interval)
+mode: adaptive
+
+# Control loop sampling interval in seconds
+interval_seconds: 2
+
+# Root cgroup v2 slice (must have +cpu controller enabled in subtree_control)
+cgroup_root: /sys/fs/cgroup/hostfair.slice
+
+# Monitored applications and their base cpu.weight values
+# Base weights: High = 200, Normal = 100, Low = 50
+apps:
+  app_shop:
+    base_weight: 100
+    description: "E-commerce storefront (simulated noisy neighbor)"
+  app_blog:
+    base_weight: 100
+    description: "Content blog service (victim application)"
+  app_api:
+    base_weight: 200
+    description: "High-priority core API service"
+
+# Detection thresholds (percentages)
+thresholds:
+  # Normal state: all apps have PSI some avg10 < 10%
+  psi_normal_max: 10.0
+  # Contention detected when any victim has PSI some avg10 > 15%
+  psi_contention_min: 15.0
+  # AND another app has CPU usage > 70%
+  cpu_noisy_min: 70.0
+  # Cooldown recovery triggers when all apps have PSI some avg10 < 5%
+  psi_cooldown_max: 5.0
+  # Number of consecutive low-PSI cycles (3 * 2s = 6s) required for recovery
+  cooldown_cycles_required: 3
+
+# Resource control bounds & step sizes
+controls:
+  weight_min: 20
+  weight_max: 500
+  weight_step: 25
+  # 60% CPU bandwidth cap (60,000 us quota per 100,000 us period) for noisy apps
+  noisy_cpu_max: "60000 100000"
+  # 33% static cap used in 'static' benchmark mode
+  static_cpu_max: "33000 100000"
+  # Uncapped CPU bandwidth so idle CPU is never wasted
+  default_cpu_max: "max"
+
+# CSV metrics output path (relative to project root)
+logging:
+  metrics_file: "logs/metrics.csv"

@@ -1,0 +1,13 @@
+mode,app,phase,requests,errors,throughput_rps,p50_ms,p95_ms
+default,app_api,contention,240,0,10.03,16.69,20.70
+default,app_blog,contention,480,0,20.02,27.75,33.35
+default,app_api,recovery,120,0,10.07,18.12,20.77
+default,app_blog,recovery,240,0,20.06,19.83,26.82
+static,app_api,contention,240,0,10.03,16.15,34.33
+static,app_blog,contention,480,0,20.02,20.93,40.28
+static,app_api,recovery,120,0,10.07,16.31,21.63
+static,app_blog,recovery,240,0,20.06,17.35,27.88
+adaptive,app_api,contention,240,0,10.04,16.90,18.24
+adaptive,app_blog,contention,480,0,20.03,25.76,28.81
+adaptive,app_api,recovery,120,0,10.07,16.05,21.14
+adaptive,app_blog,recovery,240,0,20.06,19.62,27.45
